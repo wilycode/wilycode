@@ -18,6 +18,14 @@ composer require wilycode/router
 
 Add [`router-attribute`](https://github.com/wilycode/router-attribute) for PHP attribute routes, or [`router-profiler`](https://github.com/wilycode/router-profiler) for diagnostics. Both are optional.
 
+### Typed DTO mapping
+
+```bash
+composer require wilycode/mapper
+```
+
+`mapper` maps arrays, database rows, and objects into typed DTOs through their constructors. It also supports nested DTOs, collections, naming conventions, and explicit source paths. See the [package README](https://github.com/wilycode/mapper#readme) for examples.
+
 ### Forms and validation
 
 ```bash
