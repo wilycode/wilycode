@@ -11,6 +11,7 @@ Some packages define **contracts** (interfaces); others provide implementations 
 | Area | Core package | Optional implementations and extensions |
 | --- | --- | --- |
 | Filtering | [`filter`](https://github.com/wilycode/filter) | [`filters`](https://github.com/wilycode/filters) |
+| DTO mapping | [`mapper`](https://github.com/wilycode/mapper) | — |
 | Validation | [`validator`](https://github.com/wilycode/validator) | [`validators`](https://github.com/wilycode/validators), [`recaptcha-validator`](https://github.com/wilycode/recaptcha-validator) |
 | Forms | [`form`](https://github.com/wilycode/form) | [`form-csrf`](https://github.com/wilycode/form-csrf), [`form-image-upload`](https://github.com/wilycode/form-image-upload) |
 | Database | [`database`](https://github.com/wilycode/database) | [`database-pdo`](https://github.com/wilycode/database-pdo), [`database-mysqli`](https://github.com/wilycode/database-mysqli) |
