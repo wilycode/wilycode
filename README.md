@@ -80,7 +80,7 @@ Explore WilyCode libraries by category. Select a category to discover available 
 <div><small>&nbsp;</small></div>
 <p><a href="#core"><img src="docs/assets/icons/core.png" alt="" width="48" height="48"></a></p>
 <p><strong>Core & application</strong></p>
-<p>Composable form handling, validation, dependency injection and configuration.</p>
+<p>Composable form handling, typed DTO mapping, validation, dependency injection and configuration.</p>
 <p><a href="#core">Explore packages →</a></p>
 <div><small>&nbsp;</small></div>
 </td>
@@ -163,6 +163,7 @@ Below are the WilyCode libraries, grouped by responsibility. Follow each link fo
 | [`wilycode/dotenv`](https://github.com/wilycode/dotenv) | Strict, lightweight `.env` configuration loader. |
 | [`wilycode/filter`](https://github.com/wilycode/filter) | Small reusable filter contract. |
 | [`wilycode/filters`](https://github.com/wilycode/filters) | Ready-made string, type, array and slug filters. |
+| [`wilycode/mapper`](https://github.com/wilycode/mapper) | Constructor-based mapping from arrays and objects into typed PHP DTOs ([Packagist](https://packagist.org/packages/wilycode/mapper)). |
 | [`wilycode/validator`](https://github.com/wilycode/validator) | Validation contracts and structured, nested errors. |
 | [`wilycode/validators`](https://github.com/wilycode/validators) | Ready-made validators for common input types. |
 | [`wilycode/form`](https://github.com/wilycode/form) | Form fields, nested fieldsets, collections and transparent fields. |
